@@ -172,14 +172,9 @@ Le projet n'entraîne aucun modèle : seules les données changent. Quand le sit
 - **Docker pour la base.** L'environnement est reproductible : une commande suffit, sans installer PostgreSQL sur la machine. Le conteneur est limité à 512 Mo de mémoire et n'est accessible que depuis la machine locale.
 - **Consigne de prudence pour le modèle de langage.** Le modèle doit répondre uniquement à partir du contexte et indiquer qu'il ne sait pas quand l'information est absente.
 
-## Limites et pistes d'amélioration
 
-- Évaluer la qualité de la recherche avec un jeu de questions de test
-- Script unique de mise à jour automatique des données, avec contrôle de sécurité
-- Mise à jour incrémentale à partir du hash du contenu de chaque page
-- Système de recommandation de filières
-- Conteneurisation du chatbot dans Docker Compose
+
 
 ## Auteure
 
-Projet réalisé par Mehdad, étudiante en ingénierie Data Science et Cloud Computing.
+Projet réalisé par Hajar Mehdad, étudiante en ingénierie Data Science et Cloud Computing.
